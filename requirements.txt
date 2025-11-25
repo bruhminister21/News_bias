@@ -1,0 +1,17 @@
+flask
+flask-sqlalchemy
+newspaper3k
+tldextract
+requests
+beautifulsoup4
+feedparser
+schedule
+textblob
+vaderSentiment
+nltk
+transformers
+torch
+numpy
+scikit-learn
+sqlalchemy
+psycopg2-binary
